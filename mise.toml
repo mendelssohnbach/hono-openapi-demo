@@ -1,0 +1,6 @@
+[env]
+NODE_ENV = "develop"
+
+[tools]
+node = "24.16.0"
+npm = "11.3.0"
